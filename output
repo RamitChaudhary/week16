@@ -1,0 +1,23 @@
+===== Nepal School Census Report =====
+
+Total students: 7     Valid records: 5     Invalid: 2
+
+-- Student List --
+
+R.B.T. Ram Bahadur Thapa      | 18 | Grade 12 | VALID
+S.K.R. Sita Kumari Rai        | 17 | Grade 11 | VALID
+H.P.S. Hari Prasad Sharma     | 19 | Grade 12 | VALID
+G.D.T. Gita Devi Tamang       | 16 | Grade 10 | VALID
+B.K.L. Bikash Kumar Limbu     | 18 | Grade 12 | VALID
+A.R.   Anita Rai              | 17 | Grade 11 | INVALID
+D.S.   Deepak Shah            | 20 | Grade 12 | INVALID
+
+Statistics:
+Average age: 17.9
+Longest name: Hari Prasad Sharma (18 chars)
+
+Students per School:
+ICK College: 2 students
+ICP College: 2 students
+Itahari Int. College: 3 students
+
